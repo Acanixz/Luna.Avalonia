@@ -9,15 +9,15 @@ The demo app from `samples/Luna.Avalonia.Demo`, with the window chrome drawn by 
 
 Blue variant (check boxes, radio buttons, text boxes, combo box, slider):
 
-![Luna.Avalonia Blue variant: check boxes, radio buttons, text boxes, a combo box and a slider](docs/screenshots/blue-inputs.png)
+![Luna.Avalonia Blue variant: check boxes, radio buttons, text boxes, a combo box and a slider](https://raw.githubusercontent.com/Acanixz/Luna.Avalonia/main/docs/screenshots/blue-inputs.png)
 
 Dark variant, same controls:
 
-![Luna.Avalonia Dark variant: the same check boxes, radio buttons, text boxes, combo box and slider](docs/screenshots/dark-inputs.png)
+![Luna.Avalonia Dark variant: the same check boxes, radio buttons, text boxes, combo box and slider](https://raw.githubusercontent.com/Acanixz/Luna.Avalonia/main/docs/screenshots/dark-inputs.png)
 
 Menu with checkable and radio items, over determinate and indeterminate progress bars:
 
-![Luna.Avalonia Blue variant: an open menu with a check mark item and a radio item, above four progress bars](docs/screenshots/blue-menu.png)
+![Luna.Avalonia Blue variant: an open menu with a check mark item and a radio item, above four progress bars](https://raw.githubusercontent.com/Acanixz/Luna.Avalonia/main/docs/screenshots/blue-menu.png)
 
 ## Requirements
 
@@ -41,12 +41,10 @@ These steps start from a new app made with the Avalonia templates.
    dotnet new avalonia.app -o MyApp -av 11.3.22
    ```
 
-2. Add Luna.Avalonia to the app. It is not on NuGet yet, so clone this repository next to the
-   app and reference the project:
+2. Add the package:
 
    ```
-   git clone https://github.com/Acanixz/Luna.Avalonia.git
-   dotnet add MyApp reference Luna.Avalonia/src/Luna.Avalonia/Luna.Avalonia.csproj
+   dotnet add MyApp package Luna.Avalonia
    ```
 
 3. In `MyApp/App.axaml`, replace `<FluentTheme />` with `<LunaTheme />`:
@@ -109,9 +107,9 @@ Claude, Anthropic's AI model, under Acanixz's direction and review, using
 
 ## License
 
-MIT - see [LICENSE](LICENSE). Luna.Avalonia is a port of
+MIT - see [LICENSE](https://github.com/Acanixz/Luna.Avalonia/blob/main/LICENSE). Luna.Avalonia is a port of
 [XP.css](https://github.com/botoxparty/XP.css) (MIT, Copyright 2020 Adam Hammad, Jordan Scales)
 and includes controls ported from [Classic.Avalonia](https://github.com/BAndysc/Classic.Avalonia)
 (MIT, Copyright (c) 2024 BAndysc); both copyright and permission notices are reproduced in
-[LICENSE](LICENSE), under "Third-party notices". The vendored MS Sans Serif fonts carry their own
+[LICENSE](https://github.com/Acanixz/Luna.Avalonia/blob/main/LICENSE), under "Third-party notices". The vendored MS Sans Serif fonts carry their own
 CC BY-SA 3.0 license - see `src/Luna.Avalonia/Assets/Fonts/ATTRIBUTION.txt`.

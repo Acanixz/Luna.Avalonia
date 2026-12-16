@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <PackageId>Luna.Avalonia</PackageId>
@@ -7,7 +7,12 @@
     <PackageProjectUrl>https://github.com/Acanixz/Luna.Avalonia</PackageProjectUrl>
     <RepositoryUrl>https://github.com/Acanixz/Luna.Avalonia</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
-    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <!-- Not a plain MIT expression: the assembly embeds the MS Sans Serif fonts, which are
+         CC BY-SA 3.0. NuGet only accepts OSI/FSF-approved licenses in an expression, so the
+         full LICENSE (MIT + third-party notices) ships as the package license instead. -->
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>avalonia;theme;xp;windows-xp;luna;retro;skin;controls;ui;desktop</PackageTags>
     <Version>0.2.1</Version>
   </PropertyGroup>
 
@@ -27,6 +32,7 @@
        LICENSE (including third-party notices) and the font attribution ship inside the .nupkg. -->
   <ItemGroup>
     <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
     <None Include="Assets\Fonts\*.txt" Pack="true" PackagePath="Assets\Fonts\" />
   </ItemGroup>
 
